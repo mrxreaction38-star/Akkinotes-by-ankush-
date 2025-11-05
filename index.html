@@ -1,0 +1,231 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anki Notes — Free Exam-Ready Notes</title>
+  <meta name="description" content="Free, high-quality notes, PYQs and video guides for BBA, BCA, MCA, BTech, MBA, B.Sc — aligned with CCSU, AKTU, IPU & more." />
+  <!-- Tailwind CDN for quick prototype (replace with proper build for production) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small custom styles */
+    .glass { background: rgba(255,255,255,0.7); backdrop-filter: blur(6px); }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-slate-50 to-white text-slate-900 antialiased">
+  <header class="max-w-6xl mx-auto p-6 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold">N</div>
+      <div>
+        <div class="font-bold text-lg">Anki</div>
+        <div class="text-xs text-slate-500">Notes</div>
+      </div>
+    </a><nav class="hidden md:flex gap-6 items-center">
+  <a href="#courses" class="text-sm hover:underline">Courses</a>
+  <a href="#why" class="text-sm hover:underline">Why Students Love Us</a>
+  <a href="#universities" class="text-sm hover:underline">Universities</a>
+  <a href="#support" class="text-sm hover:underline">Support</a>
+  <a href="https://akki-notes.vercel.app/login" class="text-sm px-3 py-1 border rounded">Login</a>
+  <a href="https://akki-notes.vercel.app/join" class="text-sm px-3 py-1 bg-blue-600 text-white rounded">Join Free</a>
+</nav>
+
+<div class="md:hidden">
+  <button id="mobileToggle" class="p-2 border rounded">Menu</button>
+</div>
+
+  </header>  <main class="max-w-6xl mx-auto px-6">
+    <!-- Hero -->
+    <section class="grid md:grid-cols-2 gap-8 items-center py-12">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Where smart study meets zero stress.</h1>
+        <p class="mt-4 text-slate-600">Free, high-quality resources for BBA, BCA, MCA, BTech, MBA, B.Sc — aligned with CCSU, AKTU, IPU & more.</p><div class="mt-6 flex gap-3">
+      <a href="#courses" class="px-5 py-3 bg-blue-600 text-white rounded-md shadow">Explore Courses</a>
+      <a href="#support" class="px-5 py-3 border rounded-md">Support the Mission</a>
+    </div>
+
+    <p class="mt-6 text-sm text-slate-500">⚡Built by Ankush sharma  — coder bhai ❤️</p>
+
+   
+  </div>
+
+  <div class="bg-white rounded-xl p-6 shadow-lg glass">
+    <h3 class="text-lg font-medium">Get started — pick a course</h3>
+    <div class="mt-4 grid grid-cols-2 gap-3">
+      <a class="p-3 border rounded hover:shadow" href="#">BBA Full Notes</a>
+      <a class="p-3 border rounded hover:shadow" href="#">BCA Full Notes</a>
+      <a class="p-3 border rounded hover:shadow" href="#">MCA Full Notes</a>
+      <a class="p-3 border rounded hover:shadow" href="#">B.Tech Full Notes</a>
+      <a class="p-3 border rounded hover:shadow" href="#">MBA Full Notes</a>
+      <a class="p-3 border rounded hover:shadow" href="#">B.Sc Full Notes</a>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section id="why" class="py-10">
+  <h2 class="text-2xl font-bold">Why Students Love Us</h2>
+  <p class="text-slate-500 mt-2">We don’t just share notes — we build learning ecosystems that make success inevitable.</p>
+
+  <div class="mt-6 grid md:grid-cols-3 gap-6">
+    <div class="p-6 border rounded-lg bg-white shadow-sm">
+      <h4 class="font-semibold">Smart Notes</h4>
+      <p class="text-sm mt-2 text-slate-500">Crisp, well-structured PDFs designed for quick revision and deep understanding — no fluff, only value.</p>
+    </div>
+
+    <div class="p-6 border rounded-lg bg-white shadow-sm">
+      <h4 class="font-semibold">Video Guides</h4>
+      <p class="text-sm mt-2 text-slate-500">Curated YouTube playlists for every subject — learn visually, learn faster, retain longer.</p>
+    </div>
+
+    <div class="p-6 border rounded-lg bg-white shadow-sm">
+      <h4 class="font-semibold">PYQs & Solutions</h4>
+      <p class="text-sm mt-2 text-slate-500">Previous Year Questions with expert solutions — your secret weapon for acing exams.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Courses list -->
+<section id="courses" class="py-10">
+  <h2 class="text-2xl font-bold">Courses We Support</h2>
+  <p class="text-slate-500 mt-2">From commerce to tech — we've got your back with exam-ready resources.</p>
+
+  <div class="mt-6 grid md:grid-cols-3 gap-6">
+    <div class="p-6 border rounded-lg bg-white shadow-sm">
+      <h4 class="font-semibold">BBA Full Notes • PYQs • Video Guides</h4>
+    </div>
+    <div class="p-6 border rounded-lg bg-white shadow-sm">
+      <h4 class="font-semibold">BCA Full Notes • PYQs • Video Guides</h4>
+    </div>
+    <div class="p-6 border rounded-lg bg-white shadow-sm">
+      <h4 class="font-semibold">MCA Full Notes • PYQs • Video Guides</h4>
+    </div>
+    <div class="p-6 border rounded-lg bg-white shadow-sm">
+      <h4 class="font-semibold">MBA Full Notes • PYQs • Video Guides</h4>
+    </div>
+    <div class="p-6 border rounded-lg bg-white shadow-sm">
+      <h4 class="font-semibold">B.Tech Full Notes • PYQs • Video Guides</h4>
+    </div>
+    <div class="p-6 border rounded-lg bg-white shadow-sm">
+      <h4 class="font-semibold">B.Sc Full Notes • PYQs • Video Guides</h4>
+    </div>
+  </div>
+</section>
+
+<!-- Universities / Partners -->
+<section id="universities" class="py-10">
+  <h2 class="text-2xl font-bold">Trusted by Students Across</h2>
+  <p class="text-slate-500 mt-2">We align with real syllabi — not just generic content. You're in good company.</p>
+
+  <div class="mt-6 grid md:grid-cols-2 gap-6">
+    <div class="p-6 border rounded-lg bg-white shadow-sm">
+      <h4 class="font-semibold">Universities</h4>
+      <ul class="mt-3 text-sm text-slate-600 space-y-1">
+        <li>Chaudhary Charan Singh University (CCSU)</li>
+        <li>Dr. A.P.J. Abdul Kalam Technical University (AKTU)</li>
+        <li>Guru Gobind Singh Indraprastha University (IPU)</li>
+        <li>Maharshi Dayanand University (MDU)</li>
+      </ul>
+    </div>
+
+    <div class="p-6 border rounded-lg bg-white shadow-sm">
+      <h4 class="font-semibold">Partner Colleges</h4>
+      <ul class="mt-3 text-sm text-slate-600 space-y-1">
+        <li>Meerut Institute of Engineering & Technology (MIET)</li>
+        <li>Institute of Engineering & Technology (IET)</li>
+        <li>GLA University</li>
+        <li>Sharda University</li>
+      </ul>
+      <div class="mt-3 text-sm text-slate-500">+50+ Colleges using Anki Notes</div>
+    </div>
+  </div>
+</section>
+
+<!-- Support / Donate -->
+<section id="support" class="py-10">
+  <h2 class="text-2xl font-bold">Support the Mission</h2>
+  <p class="text-slate-500 mt-2">Keep Anki Notes free forever. Your contribution fuels quality education for thousands.</p>
+
+  <div class="mt-6 flex items-center gap-4">
+    <div class="inline-flex items-center gap-2">
+      <button class="px-4 py-2 bg-white border rounded shadow" data-amount="50">₹50</button>
+      <button class="px-4 py-2 bg-white border rounded shadow" data-amount="100">₹100</button>
+      <button class="px-4 py-2 bg-white border rounded shadow" data-amount="200">₹200</button>
+    </div>
+
+    <button id="donateBtn" class="px-5 py-3 bg-red-600 text-white rounded">❤️ Donate ₹50</button>
+    <div class="text-sm text-slate-500">✅ Secure payments via Razorpay</div>
+  </div>
+</section>
+
+<footer class="py-10 text-sm text-slate-500">
+  <div class="border-t pt-6 flex flex-col md:flex-row items-start md:items-center justify-between">
+    <div>
+      <div class="font-semibold">Anki Notes</div>
+      <div class="mt-1">Empowering students with free, high-quality academic resources — one PDF at a time.</div>
+      <div class="mt-2">⚡AKKI BY ANKUSH SHARMA - The ONE -Man Army</div>
+    </div>
+
+    <div class="mt-4 md:mt-0">
+      <div>Quick Links</div>
+      <ul class="mt-2">
+        <li><a href="#" class="hover:underline">Home</a></li>
+        <li><a href="#courses" class="hover:underline">Courses</a></li>
+      </ul>
+    </div>
+
+    <div class="mt-4 md:mt-0">
+      <div>Connect With Me</div>
+      <a class="mt-2 inline-block" href="https://www.youtube.com/">▶️ YouTube</a>
+    </div>
+  </div>
+
+  <div class="mt-6 text-slate-400">© 2025 Anki Notes. Crafted with ❤️ byAnkush sharma AKKI All rights reserved.</div>
+</footer>
+
+  </main>  <!-- Donate modal + minimal JS -->  <div id="modal" class="fixed inset-0 hidden items-center justify-center z-50">
+    <div class="absolute inset-0 bg-black/40" onclick="closeModal()"></div>
+    <div class="bg-white rounded-lg p-6 z-10 w-full max-w-md">
+      <h3 class="font-semibold text-lg">Support Anki Notes</h3>
+      <p class="text-sm text-slate-500 mt-2">Choose an amount and you will be redirected to a secure checkout.</p><div class="mt-4 flex gap-2">
+    <button class="px-4 py-2 bg-white border rounded" onclick="pay(50)">₹50</button>
+    <button class="px-4 py-2 bg-white border rounded" onclick="pay(100)">₹100</button>
+    <button class="px-4 py-2 bg-white border rounded" onclick="pay(200)">₹200</button>
+  </div>
+
+  <div class="mt-4 flex justify-end gap-2">
+    <button class="px-4 py-2 border rounded" onclick="closeModal()">Cancel</button>
+  </div>
+</div>
+
+  </div>  <script>
+    const modal = document.getElementById('modal');
+    const donateBtn = document.getElementById('donateBtn');
+
+    donateBtn.addEventListener('click', () => {
+      openModal();
+    });
+
+    document.querySelectorAll('[data-amount]').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const a = btn.getAttribute('data-amount');
+        donateBtn.innerText = `❤️ Donate ₹${a}`;
+      });
+    });
+
+    function openModal() { modal.classList.remove('hidden'); modal.classList.add('flex'); }
+    function closeModal() { modal.classList.remove('flex'); modal.classList.add('hidden'); }
+
+    function pay(amount) {
+      // For a real site integrate Razorpay or other provider.
+      alert('This is a demo. Integrate Razorpay with server-side order creation for production.\nRequested amount: ₹' + amount);
+      closeModal();
+    }
+
+    // Mobile toggle
+    document.getElementById('mobileToggle').addEventListener('click', () => {
+      const nav = document.querySelector('nav');
+      nav.classList.toggle('hidden');
+    });
+  </script></body>
+</html>
